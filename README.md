@@ -39,8 +39,8 @@ This repository implements a **Guided Contrastive Graph Transformer** for unsupe
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/Jayakarthik6788/Unsupervised-3D-Textured-Surface-Segmrntation.git
-   cd Unsupervised-3D-Textured-Surface-Segmrntation
+   git clone https://github.com/Harsha-1709/Confidence-Guided-Graph-Transformer-Framework.git
+   cd Confidence-Guided-Graph-Transformer-Framework
    ```
 
 2. **Install requirements**:
@@ -82,3 +82,23 @@ Once launched, open your web browser and navigate to `http://127.0.0.1:7860/` to
 2. **Feature Extraction**: Local 3D patch features are encoded using a 3D CNN patch encoder.
 3. **Contrastive Pre-training**: Graph Transformer is pre-trained by maximizing agreement between different augmented views of the same mesh.
 4. **Pseudo-Label Clustering**: A clustering mechanism dynamically assigns pseudo-labels to guide classification training iteratively.
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! If you have suggestions for improvements, feature requests, or bug reports, please feel free to open an issue or submit a pull request.
+
+### How to Contribute
+1. **Fork the Repository** to your own GitHub account.
+2. **Clone the Fork**:
+   ```bash
+   git clone https://github.com/YOUR-USERNAME/Confidence-Guided-Graph-Transformer-Framework.git
+   cd Confidence-Guided-Graph-Transformer-Framework
+   ```
+3. **Create a Feature Branch** (`git checkout -b feature/amazing-feature`).
+4. **Commit your Changes** (`git commit -m 'Add some amazing feature'`).
+5. **Push to the Branch** (`git push origin feature/amazing-feature`).
+6. **Open a Pull Request** describing your changes.
+
+Please ensure your code follows the existing style and is well-documented.
